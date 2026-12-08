@@ -34,4 +34,4 @@ Stick around and I'm sure you'll find something exciting as I to continue buildi
 ### Socials I Use
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/claire-domeny/) [![Itch.io](https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white)](https://cmdomeny.itch.io/)
 
-[<iframe width="560" height="315" src="https://www.youtube.com/embed/j6VISdvJBcs?si=O3xCQG_tazCD1sA8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]
+[!<iframe width="560" height="315" src="https://www.youtube.com/embed/j6VISdvJBcs?si=O3xCQG_tazCD1sA8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]
