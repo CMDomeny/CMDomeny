@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 ## G'day, I'm Claire!
-I'm a programmer with an interest in gaming systems & infrastructure. Recently I acted as the backed network and UI/UX programmer for Ashes Above, a real-time strategy game alongside my team at AIE. I've also been developing a procedural terrain generator plugin for Unreal Engine 5.4 with the hopes to utilise it in future game or live link projects.
+I'm a programmer with an interest in gaming systems & infrastructure. Recently I acted as the backed network and UI/UX programmer for [Ashes Above](https://www.youtube.com/watch?v=j6VISdvJBcs), a real-time strategy game alongside my team at AIE. I've also been developing a procedural terrain generator plugin for Unreal Engine 5.4 with the hopes to utilise it in future game or live link projects.
 
 Stick around and I'm sure you'll find something exciting as I to continue building worlds for everyone to enjoy!
 
@@ -33,5 +33,3 @@ Stick around and I'm sure you'll find something exciting as I to continue buildi
 
 ### Socials I Use
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/claire-domeny/) [![Itch.io](https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white)](https://cmdomeny.itch.io/)
-
-[!<iframe width="560" height="315" src="https://www.youtube.com/embed/j6VISdvJBcs?si=O3xCQG_tazCD1sA8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]
